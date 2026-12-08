@@ -29,7 +29,7 @@ fn ligne_suivante(ligne_davant: &Vec<u8>) -> Vec<u8> {
         let centre: u8 = ligne_davant[i];
         let droite: u8 = if i == longueur - 1 {
             0
-            // Idem pour le bord droit
+            // idem pour le bord droit
         } else {
             ligne_davant[i + 1]
         };
